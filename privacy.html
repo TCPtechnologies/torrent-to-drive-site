@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy - Torrent to Drive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of service</a>
+  </header>
+
+  <h1>Privacy policy</h1>
+  <p class="muted">Torrent to Drive for Android. Last updated 17 December 2026.</p>
+
+  <p>
+    This policy explains what the Torrent to Drive app ("the app") does with your information. The app has no
+    server and no developer-run backend. It does not collect analytics, show ads or send any of your data to the
+    developer.
+  </p>
+
+  <h2>Google account and Google Drive</h2>
+  <p>
+    When you sign in, the app asks Google for one permission: <code>drive.file</code>, which lets it create files
+    in your Google Drive and see, edit or delete only the files and folders the app itself created. The app cannot
+    read, list or change any other file in your Drive.
+  </p>
+  <p>The app uses this access only to:</p>
+  <ul>
+    <li>create the folder you name and upload the file you chose into it;</li>
+    <li>list the folders the app created, so you can pick one again;</li>
+    <li>read your Drive's free space before an upload, so it can warn you if the file will not fit;</li>
+    <li>read back the uploaded file's size and checksums, to confirm it arrived intact, and whether Drive can play it;</li>
+    <li>show which Google account is signed in.</li>
+  </ul>
+  <p>
+    Sign-in is handled by Google Play services on your phone. The app keeps only a short-lived access token in
+    memory and the email address of the signed-in account on the phone. Your Google password is never seen by the app.
+  </p>
+  <p>
+    Data from Google APIs is not sold, not shared with anyone, not used for advertising and not used to train AI
+    models. Torrent to Drive's use and transfer of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    including the Limited Use requirements.
+  </p>
+
+  <h2>What is stored on your phone</h2>
+  <ul>
+    <li>The signed-in account's email address.</li>
+    <li>For the current transfer: the magnet link, the chosen file's name and size, the Drive folder, the number
+      of bytes Drive has confirmed, and the Drive upload link, which is encrypted with a key kept in Android
+      Keystore. This is deleted when the transfer finishes or is cancelled.</li>
+    <li>The torrent's details (names, sizes and checksums of its files), so a transfer can resume after a restart.</li>
+  </ul>
+  <p>
+    The downloaded file itself is never written to your phone's storage. Everything above is removed when you
+    uninstall the app or clear its data.
+  </p>
+
+  <h2>The BitTorrent network</h2>
+  <p>
+    To download, the app connects to other BitTorrent users (peers), to trackers and to the distributed hash table
+    (DHT). As with any BitTorrent app, these can see your IP address and which torrent you are downloading. The app
+    does not upload pieces to other peers.
+  </p>
+
+  <h2>Removing access</h2>
+  <p>
+    Tap <strong>Disconnect</strong> in the app, or remove "Torrent to Drive" at
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Files the app already
+    uploaded stay in your Drive until you delete them.
+  </p>
+
+  <h2>Children</h2>
+  <p>The app is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy: open an issue at
+    <a href="https://github.com/TCPtechnologies/torrent-to-drive-site/issues">github.com/TCPtechnologies/torrent-to-drive-site/issues</a>.
+  </p>
+
+  <footer>
+    <a href="index.html">Home</a>
+    <a href="terms.html">Terms of service</a>
+  </footer>
+</body>
+</html>
